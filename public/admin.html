@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>星芽同步练 · 家长课时管理与试听台</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #fffdf7;
+        color: #2d241e;
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 24px 20px 60px;
+      }
+      .header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        background: #fff4e8;
+        border: 2px solid #f5b392;
+        border-radius: 18px;
+        padding: 18px 22px;
+        margin-bottom: 20px;
+      }
+      .header h1 { margin: 0; font-size: 22px; }
+      .header p { margin: 6px 0 0; color: #75685f; font-size: 14px; }
+      .tabs {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 18px;
+      }
+      .tab {
+        padding: 10px 20px;
+        border-radius: 999px;
+        border: 2px solid #e6d6c8;
+        background: #fff;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .tab.active-chinese { background: #fff0e5; border-color: #f17445; color: #c74f21; }
+      .tab.active-math { background: #ebf6ff; border-color: #4c9ee8; color: #2471b8; }
+      .tab.active-english { background: #ebf9ec; border-color: #4ca953; color: #2d7d33; }
+      .toolbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 14px;
+        flex-wrap: wrap;
+      }
+      .btn {
+        border: none;
+        border-radius: 999px;
+        padding: 9px 18px;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+        background: #f17445;
+        color: #fff;
+      }
+      .btn:disabled { opacity: 0.55; cursor: default; }
+      .btn-outline {
+        background: #fff;
+        color: #3d3129;
+        border: 2px solid #dfd0c2;
+      }
+      .list { display: flex; flex-direction: column; gap: 12px; }
+      .card {
+        background: #fff;
+        border: 2px solid #eadfd6;
+        border-radius: 16px;
+        padding: 16px 18px;
+      }
+      .card.is-open { border-color: #82c885; background: #fcfffc; }
+      .card-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .card-title { font-size: 17px; font-weight: 800; }
+      .card-meta { font-size: 13px; color: #786d64; margin-top: 4px; }
+      .badge {
+        display: inline-block;
+        padding: 2px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 700;
+        margin-left: 8px;
+      }
+      .badge-open { background: #dff5e0; color: #2b7d30; }
+      .badge-draft { background: #f2ece6; color: #85786f; }
+      .card-ops { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+      .words-box {
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px dashed #e6dcd4;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .chip {
+        background: #fff9f2;
+        border: 1px solid #efd5c3;
+        border-radius: 10px;
+        padding: 6px 10px;
+        font-size: 13px;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .chip button {
+        border: none;
+        background: #ffe7d6;
+        color: #c25222;
+        border-radius: 6px;
+        padding: 2px 7px;
+        cursor: pointer;
+        font-size: 12px;
+        font-weight: 700;
+      }
+      .chip .miss { color: #b56556; font-size: 11px; }
+      .toast {
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        background: #2d241e;
+        color: #fff;
+        padding: 10px 16px;
+        border-radius: 10px;
+        font-size: 14px;
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="header">
+        <div>
+          <h1>🌱 星芽同步练 · 家长课时切换与试听台</h1>
+          <p id="metaDesc">正在加载教材版本信息...</p>
+        </div>
+        <button class="btn" id="genOpenAudioBtn" onclick="genAudio('', false)">
+          一键补全已开放课时语音
+        </button>
+      </div>
+
+      <div class="tabs">
+        <button class="tab" id="tab-chinese" onclick="switchTab('chinese')">语文听写（统编五四制）</button>
+        <button class="tab" id="tab-math" onclick="switchTab('math')">数学口算（青岛五四制）</button>
+        <button class="tab" id="tab-english" onclick="switchTab('english')">英语单词（鲁科五四制）</button>
+      </div>
+
+      <div class="toolbar">
+        <span id="versionInfo" style="font-size: 14px; color: #6e6259;"></span>
+        <button class="btn btn-outline" onclick="loadData()">刷新状态</button>
+      </div>
+
+      <div class="list" id="list"></div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <audio id="player"></audio>
+
+    <script>
+      let state = null
+      let currentTab = 'chinese'
+      let expandedIds = new Set()
+
+      function showToast(msg) {
+        const el = document.getElementById('toast')
+        el.textContent = msg
+        el.style.display = 'block'
+        clearTimeout(window.__toastTimer)
+        window.__toastTimer = setTimeout(() => (el.style.display = 'none'), 2600)
+      }
+
+      function playUrl(url) {
+        if (!url) return showToast('该词尚未生成语音，请先点击「补全语音」')
+        const player = document.getElementById('player')
+        player.src = url + '?t=' + Date.now()
+        player.play().catch(() => showToast('播放失败，请检查浏览器音量或重试'))
+      }
+
+      function switchTab(tab) {
+        currentTab = tab
+        render()
+      }
+
+      async function loadData() {
+        const res = await fetch('/api/admin/overview')
+        state = await res.json()
+        document.getElementById('metaDesc').textContent =
+          `${state.meta.region} · ${state.meta.schoolSystem} · ${state.meta.gradeLabel}（点击右侧开关即可控制小程序目录显示哪些课时）`
+        render()
+      }
+
+      async function toggleItem(subject, id, nextEnabled) {
+        const res = await fetch('/api/admin/toggle', {
+          method: 'PATCH',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ subject, id, enabled: nextEnabled })
+        })
+        if (res.ok) {
+          showToast(nextEnabled ? '已开放至小程序目录' : '已从小程序目录隐藏')
+          await loadData()
+        }
+      }
+
+      async function genAudio(targetId, all) {
+        const btn = document.getElementById('genOpenAudioBtn')
+        btn.disabled = true
+        showToast('正在生成预制语音，请稍候...')
+        try {
+          const res = await fetch('/api/admin/gen-audio', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ targetId, all })
+          })
+          const data = await res.json()
+          if (data.ok) {
+            showToast(`完成！新生成 ${data.summary.generated} 条，跳过 ${data.summary.skipped} 条`)
+            await loadData()
+          } else {
+            showToast('生成失败：' + (data.error || '未知错误'))
+          }
+        } finally {
+          btn.disabled = false
+        }
+      }
+
+      async function previewMath(id) {
+        const res = await fetch(`/api/admin/math-preview/${id}`)
+        const data = await res.json()
+        const lines = data.questions.map((q) => `${q.index}. ${q.expression} = ${q.answer}`).join('\n')
+        alert(`【${data.title}】试抽 10 题预览：\n\n${lines}`)
+      }
+
+      function toggleExpand(id) {
+        if (expandedIds.has(id)) expandedIds.delete(id)
+        else expandedIds.add(id)
+        render()
+      }
+
+      function render() {
+        if (!state) return
+        ;['chinese', 'math', 'english'].forEach((k) => {
+          const el = document.getElementById('tab-' + k)
+          el.className = 'tab' + (currentTab === k ? ' active-' + k : '')
+        })
+
+        const listEl = document.getElementById('list')
+        listEl.innerHTML = ''
+
+        if (currentTab === 'chinese') {
+          const openNum = state.chinese.lessons.filter((x) => x.enabled).length
+          document.getElementById('versionInfo').textContent =
+            `${state.chinese.version} · 共 ${state.chinese.lessons.length} 课，当前开放 ${openNum} 课`
+          state.chinese.lessons.forEach((l) => {
+            const expanded = expandedIds.has(l.id)
+            const card = document.createElement('div')
+            card.className = 'card' + (l.enabled ? ' is-open' : '')
+            card.innerHTML = `
+              <div class="card-top">
+                <div>
+                  <div class="card-title">
+                    ${l.title}
+                    <span class="badge ${l.enabled ? 'badge-open' : 'badge-draft'}">
+                      ${l.enabled ? '已开放' : '未开放'}
+                    </span>
+                  </div>
+                  <div class="card-meta">
+                    ${l.unitTitle} · ${l.wordCount} 词 · 预制语音 ${l.audioReady}/${l.audioTotal}
+                  </div>
+                </div>
+                <div class="card-ops">
+                  <button class="btn btn-outline" onclick="toggleExpand('${l.id}')">
+                    ${expanded ? '收起词表' : '查看/试听词表'}
+                  </button>
+                  <button class="btn btn-outline" onclick="genAudio('${l.id}', false)">补全本课语音</button>
+                  <button class="btn" onclick="toggleItem('chinese', '${l.id}', ${!l.enabled})">
+                    ${l.enabled ? '关闭隐藏' : '开放给孩子'}
+                  </button>
+                </div>
+              </div>
+              ${
+                expanded
+                  ? `<div class="words-box">
+                      ${l.words
+                        .map(
+                          (w, i) => `
+                        <div class="chip">
+                          <b>${i + 1}. ${w.word}</b> <span>${w.pinyin}</span>
+                          ${
+                            w.wordAudioUrl
+                              ? `<button onclick="playUrl('${w.wordAudioUrl}')">读词</button>`
+                              : `<span class="miss">缺音频</span>`
+                          }
+                          ${
+                            w.context
+                              ? w.contextAudioUrl
+                                ? `<button onclick="playUrl('${w.contextAudioUrl}')">语境</button>`
+                                : `<span class="miss">缺语境音</span>`
+                              : ''
+                          }
+                        </div>`
+                        )
+                        .join('')}
+                    </div>`
+                  : ''
+              }
+            `
+            listEl.appendChild(card)
+          })
+        } else if (currentTab === 'math') {
+          const openNum = state.math.topics.filter((x) => x.enabled).length
+          document.getElementById('versionInfo').textContent =
+            `${state.math.version} · 共 ${state.math.topics.length} 个专项，当前开放 ${openNum} 个`
+          state.math.topics.forEach((t) => {
+            const card = document.createElement('div')
+            card.className = 'card' + (t.enabled ? ' is-open' : '')
+            card.innerHTML = `
+              <div class="card-top">
+                <div>
+                  <div class="card-title">
+                    ${t.title}
+                    <span class="badge ${t.enabled ? 'badge-open' : 'badge-draft'}">
+                      ${t.enabled ? '已开放' : '未开放'}
+                    </span>
+                  </div>
+                  <div class="card-meta">
+                    ${t.unitTitle} · ${t.desc} · 规则有效题池 ${t.validPoolCount} 道
+                  </div>
+                </div>
+                <div class="card-ops">
+                  <button class="btn btn-outline" onclick="previewMath('${t.id}')">试抽 10 题预览</button>
+                  <button class="btn" onclick="toggleItem('math', '${t.id}', ${!t.enabled})">
+                    ${t.enabled ? '关闭隐藏' : '开放给孩子'}
+                  </button>
+                </div>
+              </div>
+            `
+            listEl.appendChild(card)
+          })
+        } else {
+          const openNum = state.english.units.filter((x) => x.enabled).length
+          document.getElementById('versionInfo').textContent =
+            `${state.english.version} · 共 ${state.english.units.length} 组，当前开放 ${openNum} 组`
+          state.english.units.forEach((u) => {
+            const expanded = expandedIds.has(u.id)
+            const card = document.createElement('div')
+            card.className = 'card' + (u.enabled ? ' is-open' : '')
+            card.innerHTML = `
+              <div class="card-top">
+                <div>
+                  <div class="card-title">
+                    ${u.title}
+                    <span class="badge ${u.enabled ? 'badge-open' : 'badge-draft'}">
+                      ${u.enabled ? '已开放' : '未开放'}
+                    </span>
+                  </div>
+                  <div class="card-meta">
+                    ${u.unitTitle} · ${u.wordCount} 词 · 场景会话 ${u.dialogueCount || 0} 组 · 预制发音 ${u.audioReady}/${u.audioTotal}
+                  </div>
+                </div>
+                <div class="card-ops">
+                  <button class="btn btn-outline" onclick="toggleExpand('${u.id}')">
+                    ${expanded ? '收起内容' : '查看/试听词表与会话'}
+                  </button>
+                  <button class="btn btn-outline" onclick="genAudio('${u.id}', false)">补全本组发音</button>
+                  <button class="btn" onclick="toggleItem('english', '${u.id}', ${!u.enabled})">
+                    ${u.enabled ? '关闭隐藏' : '开放给孩子'}
+                  </button>
+                </div>
+              </div>
+              ${
+                expanded
+                  ? `<div class="words-box">
+                      ${u.words
+                        .map(
+                          (w, i) => `
+                        <div class="chip">
+                          <b>${i + 1}. ${w.word}</b> <span>${w.meaning}</span>
+                          <span style="color:#8c7f75;">(干扰项: ${w.distractors.join(' / ')})</span>
+                          ${
+                            w.audioUrl
+                              ? `<button onclick="playUrl('${w.audioUrl}')">发音</button>`
+                              : `<span class="miss">缺音频</span>`
+                          }
+                        </div>`
+                        )
+                        .join('')}
+                    </div>
+                    ${
+                      (u.dialogues || []).length > 0
+                        ? `<div class="words-box" style="flex-direction:column;align-items:stretch;">
+                            ${u.dialogues
+                              .map(
+                                (dlg) => `
+                              <div style="font-size:13px;font-weight:700;color:#2d7d33;margin-top:4px;">${dlg.title}</div>
+                              ${dlg.lines
+                                .map(
+                                  (line) => `
+                                <div class="chip" style="justify-content:space-between;">
+                                  <span><b>${line.speaker}:</b> ${line.en} <span style="color:#786d64;">（${line.zh}）</span></span>
+                                  ${
+                                    line.audioUrl
+                                      ? `<button onclick="playUrl('${line.audioUrl}')">试听</button>`
+                                      : `<span class="miss">缺音频</span>`
+                                  }
+                                </div>`
+                                )
+                                .join('')}
+                            `
+                              )
+                              .join('')}
+                          </div>`
+                        : ''
+                    }`
+                  : ''
+              }
+            `
+            listEl.appendChild(card)
+          })
+        }
+      }
+
+      loadData()
+    </script>
+  </body>
+</html>

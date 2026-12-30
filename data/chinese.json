@@ -1,0 +1,889 @@
+{
+  "version": "统编版（五四学制）三年级上册",
+  "updatedAt": "2026-12-18",
+  "lessons": [
+    {
+      "id": "zh-u1-1",
+      "unitNo": 1,
+      "unitTitle": "第一单元 · 校园生活",
+      "lessonNo": "第1课",
+      "title": "第1课《大青树下的小学》",
+      "shortTitle": "第1课《大青树下的小学》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "早晨",
+          "pinyin": "zǎo chén",
+          "context": "早晨的阳光"
+        },
+        {
+          "word": "穿戴",
+          "pinyin": "chuān dài",
+          "context": "穿戴整齐"
+        },
+        {
+          "word": "鲜艳",
+          "pinyin": "xiān yàn"
+        },
+        {
+          "word": "服装",
+          "pinyin": "fú zhuāng",
+          "context": "民族服装"
+        },
+        {
+          "word": "打扮",
+          "pinyin": "dǎ bàn"
+        },
+        {
+          "word": "敬爱",
+          "pinyin": "jìng ài",
+          "context": "敬爱的老师"
+        },
+        {
+          "word": "安静",
+          "pinyin": "ān jìng"
+        },
+        {
+          "word": "树枝",
+          "pinyin": "shù zhī"
+        },
+        {
+          "word": "好奇",
+          "pinyin": "hào qí"
+        },
+        {
+          "word": "粗壮",
+          "pinyin": "cū zhuàng"
+        }
+      ]
+    },
+    {
+      "id": "zh-u1-2",
+      "unitNo": 1,
+      "unitTitle": "第一单元 · 校园生活",
+      "lessonNo": "第2课",
+      "title": "第2课《花的学校》",
+      "shortTitle": "第2课《花的学校》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "阵雨",
+          "pinyin": "zhèn yǔ",
+          "context": "六月的阵雨"
+        },
+        {
+          "word": "荒野",
+          "pinyin": "huāng yě"
+        },
+        {
+          "word": "跳舞",
+          "pinyin": "tiào wǔ"
+        },
+        {
+          "word": "狂欢",
+          "pinyin": "kuáng huān"
+        },
+        {
+          "word": "功课",
+          "pinyin": "gōng kè",
+          "context": "做完功课"
+        },
+        {
+          "word": "放假",
+          "pinyin": "fàng jià"
+        },
+        {
+          "word": "互相",
+          "pinyin": "hù xiāng"
+        },
+        {
+          "word": "急急忙忙",
+          "pinyin": "jí jí máng máng"
+        },
+        {
+          "word": "自然",
+          "pinyin": "zì rán"
+        },
+        {
+          "word": "手臂",
+          "pinyin": "shǒu bì"
+        }
+      ]
+    },
+    {
+      "id": "zh-u2-4",
+      "unitNo": 2,
+      "unitTitle": "第二单元 · 金秋时节",
+      "lessonNo": "第4课",
+      "title": "第4课《古诗三首》",
+      "shortTitle": "第4课《古诗三首》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "寒山",
+          "pinyin": "hán shān",
+          "context": "远上寒山石径斜"
+        },
+        {
+          "word": "石径",
+          "pinyin": "shí jìng",
+          "context": "弯曲的石径"
+        },
+        {
+          "word": "霜叶",
+          "pinyin": "shuāng yè",
+          "context": "霜叶红于二月花"
+        },
+        {
+          "word": "赠送",
+          "pinyin": "zèng sòng"
+        },
+        {
+          "word": "君子",
+          "pinyin": "jūn zǐ"
+        },
+        {
+          "word": "橙黄",
+          "pinyin": "chéng huáng"
+        },
+        {
+          "word": "橘绿",
+          "pinyin": "jú lǜ"
+        },
+        {
+          "word": "挑促织",
+          "pinyin": "tiǎo cù zhī",
+          "context": "儿童挑促织"
+        }
+      ]
+    },
+    {
+      "id": "zh-u2-5",
+      "unitNo": 2,
+      "unitTitle": "第二单元 · 金秋时节",
+      "lessonNo": "第5课",
+      "title": "第5课《铺满金色巴掌的水泥道》",
+      "shortTitle": "第5课《铺满金色巴掌的水泥道》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "水泥",
+          "pinyin": "shuǐ ní"
+        },
+        {
+          "word": "放晴",
+          "pinyin": "fàng qíng",
+          "context": "雨后放晴"
+        },
+        {
+          "word": "明朗",
+          "pinyin": "míng lǎng"
+        },
+        {
+          "word": "亮晶晶",
+          "pinyin": "liàng jīng jīng"
+        },
+        {
+          "word": "院墙",
+          "pinyin": "yuàn qiáng"
+        },
+        {
+          "word": "印着",
+          "pinyin": "yìn zhe",
+          "context": "印着落叶图案"
+        },
+        {
+          "word": "排列",
+          "pinyin": "pái liè"
+        },
+        {
+          "word": "规则",
+          "pinyin": "guī zé"
+        },
+        {
+          "word": "凌乱",
+          "pinyin": "líng luàn"
+        },
+        {
+          "word": "迟到",
+          "pinyin": "chí dào"
+        }
+      ]
+    },
+    {
+      "id": "zh-u2-6",
+      "unitNo": 2,
+      "unitTitle": "第二单元 · 金秋时节",
+      "lessonNo": "第6课",
+      "title": "第6课《秋天的雨》",
+      "shortTitle": "第6课《秋天的雨》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "清凉",
+          "pinyin": "qīng liáng"
+        },
+        {
+          "word": "留意",
+          "pinyin": "liú yì",
+          "context": "没留意打开大门"
+        },
+        {
+          "word": "颜料",
+          "pinyin": "yán liào"
+        },
+        {
+          "word": "枫叶",
+          "pinyin": "fēng yè",
+          "context": "火红的枫叶"
+        },
+        {
+          "word": "邮票",
+          "pinyin": "yóu piào"
+        },
+        {
+          "word": "果树",
+          "pinyin": "guǒ shù"
+        },
+        {
+          "word": "菊花",
+          "pinyin": "jú huā"
+        },
+        {
+          "word": "仙子",
+          "pinyin": "xiān zǐ"
+        },
+        {
+          "word": "气味",
+          "pinyin": "qì wèi"
+        },
+        {
+          "word": "丰收",
+          "pinyin": "fēng shōu"
+        }
+      ]
+    },
+    {
+      "id": "zh-u3-8",
+      "unitNo": 3,
+      "unitTitle": "第三单元 · 童话世界",
+      "lessonNo": "第8课",
+      "title": "第8课《宝葫芦的秘密（节选）》",
+      "shortTitle": "第8课《宝葫芦的秘密》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "介绍",
+          "pinyin": "jiè shào"
+        },
+        {
+          "word": "声明",
+          "pinyin": "shēng míng",
+          "context": "郑重声明"
+        },
+        {
+          "word": "妖怪",
+          "pinyin": "yāo guài"
+        },
+        {
+          "word": "规矩",
+          "pinyin": "guī ju"
+        },
+        {
+          "word": "乖巧",
+          "pinyin": "guāi qiǎo"
+        },
+        {
+          "word": "劈面",
+          "pinyin": "pī miàn"
+        },
+        {
+          "word": "幸福",
+          "pinyin": "xìng fú"
+        },
+        {
+          "word": "向日葵",
+          "pinyin": "xiàng rì kuí"
+        }
+      ]
+    },
+    {
+      "id": "zh-u3-10",
+      "unitNo": 3,
+      "unitTitle": "第三单元 · 童话世界",
+      "lessonNo": "第10课",
+      "title": "第10课《在牛肚子里旅行》",
+      "shortTitle": "第10课《在牛肚子里旅行》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "旅行",
+          "pinyin": "lǚ xíng"
+        },
+        {
+          "word": "要好",
+          "pinyin": "yào hǎo",
+          "context": "一对要好的朋友"
+        },
+        {
+          "word": "咱们",
+          "pinyin": "zán men"
+        },
+        {
+          "word": "草堆",
+          "pinyin": "cǎo duī"
+        },
+        {
+          "word": "作声",
+          "pinyin": "zuò shēng",
+          "context": "藏好不作声"
+        },
+        {
+          "word": "答应",
+          "pinyin": "dā ying"
+        },
+        {
+          "word": "做梦",
+          "pinyin": "zuò mèng"
+        },
+        {
+          "word": "来得及",
+          "pinyin": "lái de jí"
+        },
+        {
+          "word": "救命",
+          "pinyin": "jiù mìng"
+        },
+        {
+          "word": "消化",
+          "pinyin": "xiāo huà"
+        }
+      ]
+    },
+    {
+      "id": "zh-u4-12",
+      "unitNo": 4,
+      "unitTitle": "第四单元 · 预测策略",
+      "lessonNo": "第12课",
+      "title": "第12课《总也倒不了的老屋》",
+      "shortTitle": "第12课《总也倒不了的老屋》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "变成",
+          "pinyin": "biàn chéng"
+        },
+        {
+          "word": "门板",
+          "pinyin": "mén bǎn"
+        },
+        {
+          "word": "准备",
+          "pinyin": "zhǔn bèi"
+        },
+        {
+          "word": "暴风雨",
+          "pinyin": "bào fēng yǔ"
+        },
+        {
+          "word": "安心",
+          "pinyin": "ān xīn"
+        },
+        {
+          "word": "主人",
+          "pinyin": "zhǔ rén"
+        },
+        {
+          "word": "墙壁",
+          "pinyin": "qiáng bì"
+        },
+        {
+          "word": "母鸡",
+          "pinyin": "mǔ jī"
+        },
+        {
+          "word": "注意",
+          "pinyin": "zhù yì"
+        },
+        {
+          "word": "吃饱",
+          "pinyin": "chī bǎo"
+        }
+      ]
+    },
+    {
+      "id": "zh-u5-15",
+      "unitNo": 5,
+      "unitTitle": "第五单元 · 留心观察",
+      "lessonNo": "第15课",
+      "title": "第15课《搭船的鸟》",
+      "shortTitle": "第15课《搭船的鸟》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "母亲",
+          "pinyin": "mǔ qīn"
+        },
+        {
+          "word": "外祖父",
+          "pinyin": "wài zǔ fù"
+        },
+        {
+          "word": "雨点",
+          "pinyin": "yǔ diǎn"
+        },
+        {
+          "word": "船夫",
+          "pinyin": "chuán fū"
+        },
+        {
+          "word": "用力",
+          "pinyin": "yòng lì"
+        },
+        {
+          "word": "船头",
+          "pinyin": "chuán tóu"
+        },
+        {
+          "word": "羽毛",
+          "pinyin": "yǔ máo"
+        },
+        {
+          "word": "翠绿",
+          "pinyin": "cuì lǜ"
+        },
+        {
+          "word": "静悄悄",
+          "pinyin": "jìng qiāo qiāo"
+        },
+        {
+          "word": "捕鱼",
+          "pinyin": "bǔ yú",
+          "context": "翠鸟冲进水里捕鱼"
+        }
+      ]
+    },
+    {
+      "id": "zh-u5-16",
+      "unitNo": 5,
+      "unitTitle": "第五单元 · 留心观察",
+      "lessonNo": "第16课",
+      "title": "第16课《金色的草地》",
+      "shortTitle": "第16课《金色的草地》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "乡下",
+          "pinyin": "xiāng xià"
+        },
+        {
+          "word": "窗前",
+          "pinyin": "chuāng qián"
+        },
+        {
+          "word": "蒲公英",
+          "pinyin": "pú gōng yīng"
+        },
+        {
+          "word": "盛开",
+          "pinyin": "shèng kāi",
+          "context": "花朵盛开"
+        },
+        {
+          "word": "常常",
+          "pinyin": "cháng cháng"
+        },
+        {
+          "word": "玩耍",
+          "pinyin": "wán shuǎ"
+        },
+        {
+          "word": "一本正经",
+          "pinyin": "yī běn zhèng jīng"
+        },
+        {
+          "word": "绒毛",
+          "pinyin": "róng máo"
+        },
+        {
+          "word": "观察",
+          "pinyin": "guān chá"
+        },
+        {
+          "word": "喜爱",
+          "pinyin": "xǐ ài"
+        }
+      ]
+    },
+    {
+      "id": "zh-u6-18",
+      "unitNo": 6,
+      "unitTitle": "第六单元 · 祖国河山",
+      "lessonNo": "第18课",
+      "title": "第18课《富饶的西沙群岛》",
+      "shortTitle": "第18课《富饶的西沙群岛》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "位于",
+          "pinyin": "wèi yú"
+        },
+        {
+          "word": "部分",
+          "pinyin": "bù fen"
+        },
+        {
+          "word": "风景",
+          "pinyin": "fēng jǐng"
+        },
+        {
+          "word": "优美",
+          "pinyin": "yōu měi"
+        },
+        {
+          "word": "物产",
+          "pinyin": "wù chǎn"
+        },
+        {
+          "word": "丰富",
+          "pinyin": "fēng fù"
+        },
+        {
+          "word": "相互",
+          "pinyin": "xiāng hù"
+        },
+        {
+          "word": "交错",
+          "pinyin": "jiāo cuò"
+        },
+        {
+          "word": "成群结队",
+          "pinyin": "chéng qún jié duì"
+        },
+        {
+          "word": "宝贵",
+          "pinyin": "bǎo guì"
+        }
+      ]
+    },
+    {
+      "id": "zh-u6-19",
+      "unitNo": 6,
+      "unitTitle": "第六单元 · 祖国河山",
+      "lessonNo": "第19课",
+      "title": "第19课《海滨小城》",
+      "shortTitle": "第19课《海滨小城》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "海滨",
+          "pinyin": "hǎi bīn"
+        },
+        {
+          "word": "街道",
+          "pinyin": "jiē dào"
+        },
+        {
+          "word": "交界",
+          "pinyin": "jiāo jiè"
+        },
+        {
+          "word": "云朵",
+          "pinyin": "yún duǒ"
+        },
+        {
+          "word": "帆船",
+          "pinyin": "fān chuán"
+        },
+        {
+          "word": "渔民",
+          "pinyin": "yú mín",
+          "context": "出海打鱼的渔民"
+        },
+        {
+          "word": "遍地",
+          "pinyin": "biàn dì"
+        },
+        {
+          "word": "躺下",
+          "pinyin": "tǎng xià"
+        },
+        {
+          "word": "满载",
+          "pinyin": "mǎn zài"
+        },
+        {
+          "word": "整洁",
+          "pinyin": "zhěng jié"
+        }
+      ]
+    },
+    {
+      "id": "zh-u6-20",
+      "unitNo": 6,
+      "unitTitle": "第六单元 · 祖国河山",
+      "lessonNo": "第20课",
+      "title": "第20课《美丽的小兴安岭》",
+      "shortTitle": "第20课《美丽的小兴安岭》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "东北",
+          "pinyin": "dōng běi"
+        },
+        {
+          "word": "脑袋",
+          "pinyin": "nǎo dai"
+        },
+        {
+          "word": "严严实实",
+          "pinyin": "yán yán shí shí"
+        },
+        {
+          "word": "挡住",
+          "pinyin": "dǎng zhù"
+        },
+        {
+          "word": "视线",
+          "pinyin": "shì xiàn",
+          "context": "挡住了人们的视线"
+        },
+        {
+          "word": "花坛",
+          "pinyin": "huā tán"
+        },
+        {
+          "word": "显得",
+          "pinyin": "xiǎn de"
+        },
+        {
+          "word": "苍翠",
+          "pinyin": "cāng cuì"
+        },
+        {
+          "word": "名贵",
+          "pinyin": "míng guì"
+        },
+        {
+          "word": "宝库",
+          "pinyin": "bǎo kù"
+        }
+      ]
+    },
+    {
+      "id": "zh-u7-21",
+      "unitNo": 7,
+      "unitTitle": "第七单元 · 我与自然",
+      "lessonNo": "第21课",
+      "title": "第21课《大自然的声音》",
+      "shortTitle": "第21课《大自然的声音》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "美妙",
+          "pinyin": "měi miào"
+        },
+        {
+          "word": "音乐家",
+          "pinyin": "yīn yuè jiā"
+        },
+        {
+          "word": "演奏",
+          "pinyin": "yǎn zòu"
+        },
+        {
+          "word": "手风琴",
+          "pinyin": "shǒu fēng qín"
+        },
+        {
+          "word": "轻柔",
+          "pinyin": "qīng róu"
+        },
+        {
+          "word": "感受",
+          "pinyin": "gǎn shòu"
+        },
+        {
+          "word": "激动",
+          "pinyin": "jī dòng"
+        },
+        {
+          "word": "合奏",
+          "pinyin": "hé zòu"
+        },
+        {
+          "word": "乐曲",
+          "pinyin": "yuè qǔ"
+        },
+        {
+          "word": "雄伟",
+          "pinyin": "xióng wěi"
+        }
+      ]
+    },
+    {
+      "id": "zh-u7-23",
+      "unitNo": 7,
+      "unitTitle": "第七单元 · 我与自然",
+      "lessonNo": "第23课",
+      "title": "第23课《带刺的朋友》",
+      "shortTitle": "第23课《带刺的朋友》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "红枣",
+          "pinyin": "hóng zǎo"
+        },
+        {
+          "word": "摆动",
+          "pinyin": "bǎi dòng"
+        },
+        {
+          "word": "无数",
+          "pinyin": "wú shù"
+        },
+        {
+          "word": "一颗",
+          "pinyin": "yī kē",
+          "context": "一颗颗红枣"
+        },
+        {
+          "word": "匆忙",
+          "pinyin": "cōng máng"
+        },
+        {
+          "word": "聪明",
+          "pinyin": "cōng míng"
+        },
+        {
+          "word": "偷枣",
+          "pinyin": "tōu zǎo"
+        },
+        {
+          "word": "追赶",
+          "pinyin": "zhuī gǎn"
+        },
+        {
+          "word": "水沟",
+          "pinyin": "shuǐ gōu"
+        },
+        {
+          "word": "暗暗",
+          "pinyin": "àn àn",
+          "context": "我暗暗钦佩"
+        }
+      ]
+    },
+    {
+      "id": "zh-u8-24",
+      "unitNo": 8,
+      "unitTitle": "第八单元 · 美好品质",
+      "lessonNo": "第24课",
+      "title": "第24课《司马光》",
+      "shortTitle": "第24课《司马光》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "庭院",
+          "pinyin": "tíng yuàn"
+        },
+        {
+          "word": "登高",
+          "pinyin": "dēng gāo"
+        },
+        {
+          "word": "跌倒",
+          "pinyin": "diē dǎo"
+        },
+        {
+          "word": "众人",
+          "pinyin": "zhòng rén"
+        },
+        {
+          "word": "放弃",
+          "pinyin": "fàng qì"
+        },
+        {
+          "word": "坚持",
+          "pinyin": "jiān chí"
+        },
+        {
+          "word": "水缸",
+          "pinyin": "shuǐ gāng"
+        },
+        {
+          "word": "得救",
+          "pinyin": "dé jiù"
+        }
+      ]
+    },
+    {
+      "id": "zh-u8-25",
+      "unitNo": 8,
+      "unitTitle": "第八单元 · 美好品质",
+      "lessonNo": "第25课",
+      "title": "第25课《掌声》",
+      "shortTitle": "第25课《掌声》",
+      "groupLabel": "",
+      "enabled": true,
+      "words": [
+        {
+          "word": "掌声",
+          "pinyin": "zhǎng shēng"
+        },
+        {
+          "word": "文静",
+          "pinyin": "wén jìng"
+        },
+        {
+          "word": "愿意",
+          "pinyin": "yuàn yì"
+        },
+        {
+          "word": "姿势",
+          "pinyin": "zī shì"
+        },
+        {
+          "word": "轮流",
+          "pinyin": "lún liú"
+        },
+        {
+          "word": "情况",
+          "pinyin": "qíng kuàng"
+        },
+        {
+          "word": "慢吞吞",
+          "pinyin": "màn tūn tūn"
+        },
+        {
+          "word": "热烈",
+          "pinyin": "rè liè"
+        },
+        {
+          "word": "持久",
+          "pinyin": "chí jiǔ"
+        },
+        {
+          "word": "鼓励",
+          "pinyin": "gǔ lì"
+        }
+      ]
+    }
+  ]
+}

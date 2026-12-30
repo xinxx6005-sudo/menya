@@ -1,0 +1,32 @@
+{
+  "region": "淄博高新区",
+  "schoolSystem": "五四学制",
+  "gradeLabel": "三年级（上）",
+  "slogan": "每天10分钟，课后轻松练",
+  "subjects": {
+    "chinese": {
+      "key": "chinese",
+      "name": "语文听写",
+      "edition": "统编版（五四制）· 纸笔听写",
+      "shortEdition": "统编版 · 五四制",
+      "ctaText": "开始听写",
+      "scopeNotice": "当前仅展示已开放的统编版五四制三年级上册课时；家长可在后台按学校进度随时开关课时。"
+    },
+    "math": {
+      "key": "math",
+      "name": "数学口算",
+      "edition": "青岛版（五四制）· 口算练习",
+      "shortEdition": "青岛版 · 五四制",
+      "ctaText": "开始口算",
+      "scopeNotice": "同步青岛版五四制三年级上册计算单元，每组按规则生成 10 道不重复的非负整数口算题。"
+    },
+    "english": {
+      "key": "english",
+      "name": "英语单词",
+      "edition": "鲁科版（五四制）· 听音选义",
+      "shortEdition": "鲁科版 · 五四制",
+      "ctaText": "开始复习",
+      "scopeNotice": "同步鲁科版五四制三年级上册核心词表；先点读熟悉发音，再完成一轮看词选义。"
+    }
+  }
+}

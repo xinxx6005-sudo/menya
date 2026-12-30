@@ -1,0 +1,7 @@
+node_modules/
+tmp_uploads/
+.env
+*.log
+# 预制音频在仓库里以 .b64 文本保存，还原出的 mp3/wav 不重复提交
+public/audio/**/*.mp3
+public/audio/**/*.wav

@@ -1,0 +1,958 @@
+{
+  "version": "鲁科版（五四学制，三起点）三年级上册",
+  "updatedAt": "2026-12-18",
+  "units": [
+    {
+      "id": "en-u1",
+      "unitNo": 1,
+      "unitCode": "Unit 1",
+      "title": "Unit 1 Greetings",
+      "unitTitle": "鲁科版五四制 · Unit 1 问候",
+      "enabled": true,
+      "words": [
+        {
+          "word": "hello",
+          "phonetic": "/həˈləʊ/",
+          "meaning": "你好",
+          "distractors": [
+            "再见",
+            "感谢"
+          ]
+        },
+        {
+          "word": "morning",
+          "phonetic": "/ˈmɔːnɪŋ/",
+          "meaning": "早晨；上午",
+          "distractors": [
+            "下午",
+            "明天"
+          ]
+        },
+        {
+          "word": "afternoon",
+          "phonetic": "/ˌɑːftəˈnuːn/",
+          "meaning": "下午",
+          "distractors": [
+            "早晨",
+            "朋友"
+          ]
+        },
+        {
+          "word": "good",
+          "phonetic": "/ɡʊd/",
+          "meaning": "好的",
+          "distractors": [
+            "新的",
+            "红色的"
+          ]
+        },
+        {
+          "word": "fine",
+          "phonetic": "/faɪn/",
+          "meaning": "健康的；很好的",
+          "distractors": [
+            "名字",
+            "尺子"
+          ]
+        },
+        {
+          "word": "thank",
+          "phonetic": "/θæŋk/",
+          "meaning": "感谢",
+          "distractors": [
+            "看见",
+            "开始"
+          ]
+        },
+        {
+          "word": "goodbye",
+          "phonetic": "/ˌɡʊdˈbaɪ/",
+          "meaning": "再见",
+          "distractors": [
+            "你好",
+            "谢谢"
+          ]
+        },
+        {
+          "word": "tomorrow",
+          "phonetic": "/təˈmɒrəʊ/",
+          "meaning": "明天",
+          "distractors": [
+            "下午",
+            "早晨"
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "场景一：校门口打招呼",
+          "lines": [
+            {
+              "speaker": "Jenny",
+              "side": "left",
+              "en": "Hi! I'm Jenny.",
+              "zh": "嗨！我是珍妮。"
+            },
+            {
+              "speaker": "Li Ming",
+              "side": "right",
+              "en": "Hello, Jenny! I'm Li Ming.",
+              "zh": "你好，珍妮！我是李明。"
+            },
+            {
+              "speaker": "Jenny",
+              "side": "left",
+              "en": "Nice to meet you.",
+              "zh": "很高兴见到你。"
+            },
+            {
+              "speaker": "Li Ming",
+              "side": "right",
+              "en": "Nice to meet you, too.",
+              "zh": "我也很高兴见到你。"
+            }
+          ]
+        },
+        {
+          "title": "场景二：早晨问候与道别",
+          "lines": [
+            {
+              "speaker": "Danny",
+              "side": "left",
+              "en": "Good morning! How are you?",
+              "zh": "早上好！你好吗？"
+            },
+            {
+              "speaker": "Wang Hong",
+              "side": "right",
+              "en": "I'm fine, thank you. And you?",
+              "zh": "我很好，谢谢你。你呢？"
+            },
+            {
+              "speaker": "Danny",
+              "side": "left",
+              "en": "I'm fine, too. Goodbye!",
+              "zh": "我也很好。再见！"
+            },
+            {
+              "speaker": "Wang Hong",
+              "side": "right",
+              "en": "See you tomorrow!",
+              "zh": "明天见！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u2",
+      "unitNo": 2,
+      "unitCode": "Unit 2",
+      "title": "Unit 2 Friends",
+      "unitTitle": "鲁科版五四制 · Unit 2 朋友",
+      "enabled": true,
+      "words": [
+        {
+          "word": "friend",
+          "phonetic": "/frend/",
+          "meaning": "朋友",
+          "distractors": [
+            "老师",
+            "家庭"
+          ]
+        },
+        {
+          "word": "name",
+          "phonetic": "/neɪm/",
+          "meaning": "名字",
+          "distractors": [
+            "数字",
+            "颜色"
+          ]
+        },
+        {
+          "word": "what",
+          "phonetic": "/wɒt/",
+          "meaning": "什么",
+          "distractors": [
+            "我的",
+            "这个"
+          ]
+        },
+        {
+          "word": "your",
+          "phonetic": "/jɔː/",
+          "meaning": "你的；你们的",
+          "distractors": [
+            "我的",
+            "他的"
+          ]
+        },
+        {
+          "word": "he",
+          "phonetic": "/hiː/",
+          "meaning": "他",
+          "distractors": [
+            "她",
+            "我们"
+          ]
+        },
+        {
+          "word": "she",
+          "phonetic": "/ʃiː/",
+          "meaning": "她",
+          "distractors": [
+            "他",
+            "你"
+          ]
+        },
+        {
+          "word": "nice",
+          "phonetic": "/naɪs/",
+          "meaning": "令人愉快的；美好的",
+          "distractors": [
+            "新的",
+            "棕色的"
+          ]
+        },
+        {
+          "word": "meet",
+          "phonetic": "/miːt/",
+          "meaning": "遇见；相逢",
+          "distractors": [
+            "感谢",
+            "开始"
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "场景一：向妈妈介绍朋友",
+          "lines": [
+            {
+              "speaker": "Li Ming",
+              "side": "left",
+              "en": "Mum, this is my friend, Wang Hong.",
+              "zh": "妈妈，这是我的朋友王红。"
+            },
+            {
+              "speaker": "Mum",
+              "side": "right",
+              "en": "Nice to meet you, Wang Hong.",
+              "zh": "很高兴见到你，王红。"
+            },
+            {
+              "speaker": "Wang Hong",
+              "side": "left",
+              "en": "Nice to meet you, too.",
+              "zh": "我也很高兴见到您。"
+            }
+          ]
+        },
+        {
+          "title": "场景二：认识新同学",
+          "lines": [
+            {
+              "speaker": "Jenny",
+              "side": "left",
+              "en": "Hello! What's your name?",
+              "zh": "你好！你叫什么名字？"
+            },
+            {
+              "speaker": "Guo Yang",
+              "side": "right",
+              "en": "My name is Guo Yang. Who's she?",
+              "zh": "我叫郭阳。她是谁？"
+            },
+            {
+              "speaker": "Jenny",
+              "side": "left",
+              "en": "She's my new friend, Lucy.",
+              "zh": "她是我的新朋友露西。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u3",
+      "unitNo": 3,
+      "unitCode": "Unit 3",
+      "title": "Unit 3 Parts of the body",
+      "unitTitle": "鲁科版五四制 · Unit 3 身体部位",
+      "enabled": true,
+      "words": [
+        {
+          "word": "head",
+          "phonetic": "/hed/",
+          "meaning": "头",
+          "distractors": [
+            "手",
+            "脚"
+          ]
+        },
+        {
+          "word": "nose",
+          "phonetic": "/nəʊz/",
+          "meaning": "鼻子",
+          "distractors": [
+            "眼睛",
+            "耳朵"
+          ]
+        },
+        {
+          "word": "eye",
+          "phonetic": "/aɪ/",
+          "meaning": "眼睛",
+          "distractors": [
+            "嘴巴",
+            "鼻子"
+          ]
+        },
+        {
+          "word": "ear",
+          "phonetic": "/ɪə/",
+          "meaning": "耳朵",
+          "distractors": [
+            "眼睛",
+            "脸"
+          ]
+        },
+        {
+          "word": "mouth",
+          "phonetic": "/maʊθ/",
+          "meaning": "嘴巴",
+          "distractors": [
+            "鼻子",
+            "耳朵"
+          ]
+        },
+        {
+          "word": "face",
+          "phonetic": "/feɪs/",
+          "meaning": "脸",
+          "distractors": [
+            "头",
+            "手臂"
+          ]
+        },
+        {
+          "word": "hand",
+          "phonetic": "/hænd/",
+          "meaning": "手",
+          "distractors": [
+            "脚",
+            "头"
+          ]
+        },
+        {
+          "word": "foot",
+          "phonetic": "/fʊt/",
+          "meaning": "脚",
+          "distractors": [
+            "手",
+            "眼睛"
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "场景一：介绍身体部位",
+          "lines": [
+            {
+              "speaker": "Danny",
+              "side": "left",
+              "en": "Look at me! This is my head.",
+              "zh": "看我！这是我的头。"
+            },
+            {
+              "speaker": "Jenny",
+              "side": "right",
+              "en": "It's a small nose and a big mouth!",
+              "zh": "这是一个小鼻子和一个大嘴巴！"
+            },
+            {
+              "speaker": "Danny",
+              "side": "left",
+              "en": "Yes! I have two eyes and two ears.",
+              "zh": "是的！我有两只眼睛和两只耳朵。"
+            }
+          ]
+        },
+        {
+          "title": "场景二：课堂小游戏",
+          "lines": [
+            {
+              "speaker": "Miss Zhang",
+              "side": "left",
+              "en": "Touch your nose, please.",
+              "zh": "请摸摸你的鼻子。"
+            },
+            {
+              "speaker": "Li Ming",
+              "side": "right",
+              "en": "OK! This is my nose.",
+              "zh": "好的！这是我的鼻子。"
+            },
+            {
+              "speaker": "Miss Zhang",
+              "side": "left",
+              "en": "Now touch your face and wave your hand!",
+              "zh": "现在摸摸你的脸，再挥挥手！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u4",
+      "unitNo": 4,
+      "unitCode": "Unit 4",
+      "title": "Unit 4 School things",
+      "unitTitle": "鲁科版五四制 · Unit 4 学习用品",
+      "enabled": true,
+      "words": [
+        {
+          "word": "pen",
+          "phonetic": "/pen/",
+          "meaning": "钢笔",
+          "distractors": [
+            "铅笔",
+            "橡皮"
+          ]
+        },
+        {
+          "word": "pencil",
+          "phonetic": "/ˈpensl/",
+          "meaning": "铅笔",
+          "distractors": [
+            "尺子",
+            "钢笔"
+          ]
+        },
+        {
+          "word": "book",
+          "phonetic": "/bʊk/",
+          "meaning": "书",
+          "distractors": [
+            "书包",
+            "尺子"
+          ]
+        },
+        {
+          "word": "bag",
+          "phonetic": "/bæɡ/",
+          "meaning": "包；书包",
+          "distractors": [
+            "铅笔盒",
+            "书"
+          ]
+        },
+        {
+          "word": "ruler",
+          "phonetic": "/ˈruːlə/",
+          "meaning": "尺子",
+          "distractors": [
+            "橡皮",
+            "铅笔"
+          ]
+        },
+        {
+          "word": "eraser",
+          "phonetic": "/ɪˈreɪzə/",
+          "meaning": "橡皮",
+          "distractors": [
+            "尺子",
+            "钢笔"
+          ]
+        },
+        {
+          "word": "pencil box",
+          "phonetic": "/ˈpensl bɒks/",
+          "meaning": "铅笔盒",
+          "distractors": [
+            "书包",
+            "书"
+          ]
+        },
+        {
+          "word": "new",
+          "phonetic": "/njuː/",
+          "meaning": "新的",
+          "distractors": [
+            "好的",
+            "蓝色的"
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "场景一：展示新文具",
+          "lines": [
+            {
+              "speaker": "Li Ming",
+              "side": "left",
+              "en": "Look! I have a new pen and a ruler.",
+              "zh": "看！我有一支新钢笔和一把尺子。"
+            },
+            {
+              "speaker": "Jenny",
+              "side": "right",
+              "en": "What's that in your hand?",
+              "zh": "你手里拿的是什么？"
+            },
+            {
+              "speaker": "Li Ming",
+              "side": "left",
+              "en": "It's my new eraser.",
+              "zh": "这是我的新橡皮。"
+            }
+          ]
+        },
+        {
+          "title": "场景二：放学收拾书包",
+          "lines": [
+            {
+              "speaker": "Wang Hong",
+              "side": "left",
+              "en": "Put your book in your bag, please.",
+              "zh": "请把你的书放进书包里。"
+            },
+            {
+              "speaker": "Danny",
+              "side": "right",
+              "en": "OK! And this is my pencil box.",
+              "zh": "好的！这是我的铅笔盒。"
+            },
+            {
+              "speaker": "Wang Hong",
+              "side": "left",
+              "en": "Put it in your bag, too.",
+              "zh": "也把它放进你的书包吧。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u5",
+      "unitNo": 5,
+      "unitCode": "Unit 5",
+      "title": "Unit 5 Colours around us",
+      "unitTitle": "鲁科版五四制 · Unit 5 颜色",
+      "enabled": true,
+      "words": [
+        {
+          "word": "colour",
+          "phonetic": "/ˈkʌlə/",
+          "meaning": "颜色",
+          "distractors": [
+            "数字",
+            "彩虹"
+          ]
+        },
+        {
+          "word": "red",
+          "phonetic": "/red/",
+          "meaning": "红色（的）",
+          "distractors": [
+            "黄色（的）",
+            "绿色（的）"
+          ]
+        },
+        {
+          "word": "yellow",
+          "phonetic": "/ˈjeləʊ/",
+          "meaning": "黄色（的）",
+          "distractors": [
+            "蓝色（的）",
+            "红色（的）"
+          ]
+        },
+        {
+          "word": "blue",
+          "phonetic": "/bluː/",
+          "meaning": "蓝色（的）",
+          "distractors": [
+            "绿色（的）",
+            "黑色（的）"
+          ]
+        },
+        {
+          "word": "green",
+          "phonetic": "/ɡriːn/",
+          "meaning": "绿色（的）",
+          "distractors": [
+            "棕色（的）",
+            "蓝色（的）"
+          ]
+        },
+        {
+          "word": "white",
+          "phonetic": "/waɪt/",
+          "meaning": "白色（的）",
+          "distractors": [
+            "黑色（的）",
+            "橙色（的）"
+          ]
+        },
+        {
+          "word": "black",
+          "phonetic": "/blæk/",
+          "meaning": "黑色（的）",
+          "distractors": [
+            "白色（的）",
+            "黄色（的）"
+          ]
+        },
+        {
+          "word": "orange",
+          "phonetic": "/ˈɒrɪndʒ/",
+          "meaning": "橙色（的）",
+          "distractors": [
+            "棕色（的）",
+            "绿色（的）"
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "场景一：询问物品颜色",
+          "lines": [
+            {
+              "speaker": "Jenny",
+              "side": "left",
+              "en": "What colour is this pen?",
+              "zh": "这支钢笔是什么颜色？"
+            },
+            {
+              "speaker": "Li Ming",
+              "side": "right",
+              "en": "It's blue. Look at the ruler!",
+              "zh": "它是蓝色的。看这把尺子！"
+            },
+            {
+              "speaker": "Jenny",
+              "side": "left",
+              "en": "It's yellow and green.",
+              "zh": "它是黄绿相间的。"
+            }
+          ]
+        },
+        {
+          "title": "场景二：我喜欢的颜色",
+          "lines": [
+            {
+              "speaker": "Wang Hong",
+              "side": "left",
+              "en": "I see red and orange.",
+              "zh": "我看见红色和橙色。"
+            },
+            {
+              "speaker": "Danny",
+              "side": "right",
+              "en": "What colour do you like?",
+              "zh": "你喜欢什么颜色？"
+            },
+            {
+              "speaker": "Wang Hong",
+              "side": "left",
+              "en": "I like green and white.",
+              "zh": "我喜欢绿色和白色。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u6-g1",
+      "unitNo": 6,
+      "unitCode": "Unit 6",
+      "title": "Unit 6 Numbers（1-5）",
+      "unitTitle": "鲁科版五四制 · Unit 6 数字（第1组）",
+      "enabled": true,
+      "words": [
+        {
+          "word": "one",
+          "phonetic": "/wʌn/",
+          "meaning": "一",
+          "distractors": [
+            "二",
+            "三"
+          ]
+        },
+        {
+          "word": "two",
+          "phonetic": "/tuː/",
+          "meaning": "二",
+          "distractors": [
+            "四",
+            "一"
+          ]
+        },
+        {
+          "word": "three",
+          "phonetic": "/θriː/",
+          "meaning": "三",
+          "distractors": [
+            "五",
+            "二"
+          ]
+        },
+        {
+          "word": "four",
+          "phonetic": "/fɔː/",
+          "meaning": "四",
+          "distractors": [
+            "一",
+            "五"
+          ]
+        },
+        {
+          "word": "five",
+          "phonetic": "/faɪv/",
+          "meaning": "五",
+          "distractors": [
+            "三",
+            "四"
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "场景一：数一数气球",
+          "lines": [
+            {
+              "speaker": "Jenny",
+              "side": "left",
+              "en": "Five balloons, please.",
+              "zh": "请给我五个气球。"
+            },
+            {
+              "speaker": "Danny",
+              "side": "right",
+              "en": "Let's count! One, two, three, four, five.",
+              "zh": "我们来数一数！一、二、三、四、五。"
+            },
+            {
+              "speaker": "Jenny",
+              "side": "left",
+              "en": "Thank you!",
+              "zh": "谢谢你！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u6-g2",
+      "unitNo": 6,
+      "unitCode": "Unit 6",
+      "title": "Unit 6 Numbers（6-10）",
+      "unitTitle": "鲁科版五四制 · Unit 6 数字（第2组）",
+      "enabled": true,
+      "words": [
+        {
+          "word": "six",
+          "phonetic": "/sɪks/",
+          "meaning": "六",
+          "distractors": [
+            "七",
+            "九"
+          ]
+        },
+        {
+          "word": "seven",
+          "phonetic": "/ˈsevn/",
+          "meaning": "七",
+          "distractors": [
+            "八",
+            "六"
+          ]
+        },
+        {
+          "word": "eight",
+          "phonetic": "/eɪt/",
+          "meaning": "八",
+          "distractors": [
+            "十",
+            "七"
+          ]
+        },
+        {
+          "word": "nine",
+          "phonetic": "/naɪn/",
+          "meaning": "九",
+          "distractors": [
+            "六",
+            "十"
+          ]
+        },
+        {
+          "word": "ten",
+          "phonetic": "/ten/",
+          "meaning": "十",
+          "distractors": [
+            "八",
+            "九"
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "场景一：询问年龄与数量",
+          "lines": [
+            {
+              "speaker": "Li Ming",
+              "side": "left",
+              "en": "How old are you?",
+              "zh": "你几岁了？"
+            },
+            {
+              "speaker": "Guo Yang",
+              "side": "right",
+              "en": "I'm eight. How many books do you have?",
+              "zh": "我八岁了。你有几本书？"
+            },
+            {
+              "speaker": "Li Ming",
+              "side": "left",
+              "en": "Six, seven, eight, nine, ten! Ten books!",
+              "zh": "六、七、八、九、十！十本书！"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-u7",
+      "unitNo": 7,
+      "unitCode": "Unit 7",
+      "title": "Unit 7 Family",
+      "unitTitle": "鲁科版五四制 · Unit 7 家庭",
+      "enabled": true,
+      "words": [
+        {
+          "word": "family",
+          "phonetic": "/ˈfæməli/",
+          "meaning": "家庭",
+          "distractors": [
+            "朋友",
+            "学校"
+          ]
+        },
+        {
+          "word": "father",
+          "phonetic": "/ˈfɑːðə/",
+          "meaning": "父亲；爸爸",
+          "distractors": [
+            "母亲；妈妈",
+            "爷爷"
+          ]
+        },
+        {
+          "word": "mother",
+          "phonetic": "/ˈmʌðə/",
+          "meaning": "母亲；妈妈",
+          "distractors": [
+            "姐妹",
+            "奶奶"
+          ]
+        },
+        {
+          "word": "brother",
+          "phonetic": "/ˈbrʌðə/",
+          "meaning": "兄；弟",
+          "distractors": [
+            "姐；妹",
+            "爸爸"
+          ]
+        },
+        {
+          "word": "sister",
+          "phonetic": "/ˈsɪstə/",
+          "meaning": "姐；妹",
+          "distractors": [
+            "兄；弟",
+            "妈妈"
+          ]
+        },
+        {
+          "word": "grandpa",
+          "phonetic": "/ˈɡrænpɑː/",
+          "meaning": "爷爷；外公",
+          "distractors": [
+            "奶奶；外婆",
+            "爸爸"
+          ]
+        },
+        {
+          "word": "grandma",
+          "phonetic": "/ˈɡrænmɑː/",
+          "meaning": "奶奶；外婆",
+          "distractors": [
+            "爷爷；外公",
+            "妈妈"
+          ]
+        },
+        {
+          "word": "teacher",
+          "phonetic": "/ˈtiːtʃə/",
+          "meaning": "老师",
+          "distractors": [
+            "朋友",
+            "家庭"
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "title": "场景一：看全家福",
+          "lines": [
+            {
+              "speaker": "Jenny",
+              "side": "left",
+              "en": "Look! This is my family.",
+              "zh": "看！这是我的一家。"
+            },
+            {
+              "speaker": "Li Ming",
+              "side": "right",
+              "en": "Is this your brother?",
+              "zh": "这是你的弟弟吗？"
+            },
+            {
+              "speaker": "Jenny",
+              "side": "left",
+              "en": "Yes. And my father is a teacher.",
+              "zh": "是的。我的爸爸是一位老师。"
+            }
+          ]
+        },
+        {
+          "title": "场景二：介绍爷爷奶奶",
+          "lines": [
+            {
+              "speaker": "Wang Hong",
+              "side": "left",
+              "en": "This is my grandpa and this is my grandma.",
+              "zh": "这是我的爷爷，这是我的奶奶。"
+            },
+            {
+              "speaker": "Danny",
+              "side": "right",
+              "en": "Who is that girl?",
+              "zh": "那个女孩是谁？"
+            },
+            {
+              "speaker": "Wang Hong",
+              "side": "left",
+              "en": "She is my sister. We are a happy family!",
+              "zh": "她是我的妹妹。我们是幸福的一家人！"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

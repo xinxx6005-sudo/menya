@@ -1,0 +1,19 @@
+{
+  "name": "xingya-tongbulian-backend",
+  "version": "1.1.0",
+  "private": true,
+  "description": "星芽同步练微信小程序后端服务（五四制三年级上册数据管理、API 与预制音频生成）",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "validate": "node scripts/validate.js",
+    "gen-audio": "node scripts/gen-audio.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "msedge-tts": "^2.0.4",
+    "multer": "^2.5.0",
+    "pinyin-pro": "^3.29.5"
+  }
+}

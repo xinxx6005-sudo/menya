@@ -1,0 +1,168 @@
+{
+  "version": "青岛版（五四学制）三年级上册",
+  "updatedAt": "2026-12-18",
+  "topics": [
+    {
+      "id": "math-u2-mul-table",
+      "unitNo": 2,
+      "unitTitle": "第二单元 · 解决问题（倍数关系）",
+      "title": "表内乘法与倍数口算",
+      "desc": "2~9 表内乘法巩固，结果为非负整数",
+      "count": 10,
+      "enabled": true,
+      "rule": {
+        "type": "mul_range",
+        "aMin": 2,
+        "aMax": 9,
+        "bMin": 3,
+        "bMax": 9
+      }
+    },
+    {
+      "id": "math-u2-div-table",
+      "unitNo": 2,
+      "unitTitle": "第二单元 · 解决问题（倍数关系）",
+      "title": "表内除法求倍数（无余数）",
+      "desc": "商为 2~9 的表内整除口算",
+      "count": 10,
+      "enabled": true,
+      "rule": {
+        "type": "div_exact",
+        "divisorMin": 2,
+        "divisorMax": 9,
+        "quotientMin": 2,
+        "quotientMax": 9
+      }
+    },
+    {
+      "id": "math-u3-mul-tens",
+      "unitNo": 3,
+      "unitTitle": "第三单元 · 多位数乘两位数",
+      "title": "整十数乘整十数",
+      "desc": "10~90 整十数相乘（如 30 × 40）",
+      "count": 10,
+      "enabled": true,
+      "rule": {
+        "type": "mul_tens_tens",
+        "aTenMin": 1,
+        "aTenMax": 9,
+        "bTenMin": 1,
+        "bTenMax": 9
+      }
+    },
+    {
+      "id": "math-u3-mul-2x1",
+      "unitNo": 3,
+      "unitTitle": "第三单元 · 多位数乘两位数",
+      "title": "两位数乘一位数",
+      "desc": "12~49 × 2~9 口算练习",
+      "count": 10,
+      "enabled": true,
+      "rule": {
+        "type": "mul_range",
+        "aMin": 12,
+        "aMax": 49,
+        "bMin": 2,
+        "bMax": 9
+      }
+    },
+    {
+      "id": "math-u3-mul-tens-2d",
+      "unitNo": 3,
+      "unitTitle": "第三单元 · 多位数乘两位数",
+      "title": "整十数乘两位数",
+      "desc": "10~90 整十数 × 11~29（如 20 × 15）",
+      "count": 10,
+      "enabled": true,
+      "rule": {
+        "type": "mul_tens_2d",
+        "tenMin": 1,
+        "tenMax": 9,
+        "bMin": 11,
+        "bMax": 29
+      }
+    },
+    {
+      "id": "math-u3-mul-2x2",
+      "unitNo": 3,
+      "unitTitle": "第三单元 · 多位数乘两位数",
+      "title": "两位数乘两位数",
+      "desc": "11~25 × 11~19 乘法口算（如 12 × 14）",
+      "count": 10,
+      "enabled": true,
+      "rule": {
+        "type": "mul_range",
+        "aMin": 11,
+        "aMax": 25,
+        "bMin": 11,
+        "bMax": 19
+      }
+    },
+    {
+      "id": "math-u4-div-tens",
+      "unitNo": 4,
+      "unitTitle": "第四单元 · 多位数除以一位数",
+      "title": "整十整百数除以一位数",
+      "desc": "几百几十或整百数除以一位数（如 240 ÷ 3）",
+      "count": 10,
+      "enabled": true,
+      "rule": {
+        "type": "div_exact_tens",
+        "divisorMin": 2,
+        "divisorMax": 9,
+        "quotientTenMin": 2,
+        "quotientTenMax": 9
+      }
+    },
+    {
+      "id": "math-u4-div-2x1",
+      "unitNo": 4,
+      "unitTitle": "第四单元 · 多位数除以一位数",
+      "title": "两位数除以一位数（无余数）",
+      "desc": "被除数 24~98，商为非负整数且无余数",
+      "count": 10,
+      "enabled": true,
+      "rule": {
+        "type": "div_exact_2d",
+        "divisorMin": 2,
+        "divisorMax": 8,
+        "quotientMin": 11,
+        "quotientMax": 24,
+        "maxDividend": 99
+      }
+    },
+    {
+      "id": "math-review-add",
+      "unitNo": 5,
+      "unitTitle": "期末巩固 · 综合口算",
+      "title": "几百几十加法口算",
+      "desc": "110~590 几百几十相加，和不超过 1000",
+      "count": 10,
+      "enabled": true,
+      "rule": {
+        "type": "add_tens",
+        "aTenMin": 11,
+        "aTenMax": 58,
+        "bTenMin": 11,
+        "bTenMax": 39,
+        "maxResult": 990
+      }
+    },
+    {
+      "id": "math-review-sub",
+      "unitNo": 5,
+      "unitTitle": "期末巩固 · 综合口算",
+      "title": "几百几十减法口算",
+      "desc": "220~890 几百几十相减，结果为正整数",
+      "count": 10,
+      "enabled": true,
+      "rule": {
+        "type": "sub_tens",
+        "aTenMin": 26,
+        "aTenMax": 89,
+        "bTenMin": 11,
+        "bTenMax": 65
+      }
+    }
+  ]
+}
