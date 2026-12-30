@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: xingya-tongbulian-backend
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev && node scripts/decode-audio.js
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: HOST
+        value: 0.0.0.0
+      - key: ADMIN_TOKEN
+        generateValue: true
